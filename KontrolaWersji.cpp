@@ -3,6 +3,6 @@
 
 int main()
 {
-    std::cout << "To jest moj pierwszy git" 
+    std::cout << "To jest moj pierwszy git";
 }
 
